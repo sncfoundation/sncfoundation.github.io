@@ -40,3 +40,7 @@ page, so the three agree with the project's README. The tiers themselves are def
 ---
 
 <sub>The SNCF does not recommend running production on a spreadsheet. If you do, please film it.</sub>
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
